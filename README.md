@@ -49,14 +49,14 @@ A estrutura do projeto é a seguinte:
 
 ```
 nextjs-pdf/
-├── app/                  # Diretório principal do aplicativo Next.js
-│   ├── api/              # Rotas da API (se houver)
-│   ├── components/        # Componentes reutilizáveis
-│   ├── page.tsx          # Página principal
-│   └── ...
-├── public/               # Arquivos estáticos
-├── styles/               # Estilos globais
-├── package.json          # Dependências e scripts do projeto
+├── app/                       # Diretório principal do aplicativo Next.js
+│   ├── page.tsx               # Página principal
+│   └── components/            # Componentes reutilizáveis
+│        ├── ReactPdf          # Componente responsavel por exibir pdf
+│        └── NavigationPage    # Componente de paginação
+├── public/                    # Arquivos estáticos
+├── styles/                    # Estilos globais
+├── package.json               # Dependências e scripts do projeto
 └── ...
 ```
 
